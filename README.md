@@ -8,8 +8,8 @@
 <p align="center"><a href="https://entryway.top"><strong>官方网站 entryway.top</strong></a> ｜ <a href="https://entryway.top">Official Website</a></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Android-1.0.19-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 1.0.19">
-  <img src="https://img.shields.io/badge/Android_TV-1.0.18-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android TV 1.0.18">
+  <img src="https://img.shields.io/badge/Android-1.0.20-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 1.0.20">
+  <img src="https://img.shields.io/badge/Android_TV-1.0.19-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android TV 1.0.19">
   <img src="https://img.shields.io/badge/Windows-开发中-8A8F98?style=flat-square" alt="Windows">
   <img src="https://img.shields.io/badge/Server-Emby%20%7C%20Jellyfin%20%7C%20Plex%20%7C%20fnOS%20%7C%20ZSpace-AA5CC3?style=flat-square" alt="Server">
 </p>
@@ -22,21 +22,25 @@
 
 | 平台 | 版本 | 构建号 | 系统要求 | 下载（Gitea） | 镜像（GitHub） |
 | --- | --- | ---: | --- | --- | --- |
-| Android 手机 | **1.0.19** | 79 | Android 8.1+ · arm64 | [entryway-release-1.0.19-arm64-v8a.apk](https://gitea.yamby.cn/yusheng/Entryway_Release/releases/download/android-phone-v1.0.19/entryway-release-1.0.19-arm64-v8a.apk) | [下载](https://github.com/YuSheng-Jack/Entryway_Release/releases/download/android-phone-v1.0.19/entryway-release-1.0.19-arm64-v8a.apk) |
-| Android TV（64 位） | **1.0.18** | 62 | Android 6.0+ · arm64 | [Entryway-tv-release-1.0.18-arm64-v8a.apk](https://gitea.yamby.cn/yusheng/Entryway_Release/releases/download/android-tv-v1.0.18/Entryway-tv-release-1.0.18-arm64-v8a.apk) | [下载](https://github.com/YuSheng-Jack/Entryway_Release/releases/download/android-tv-v1.0.18/Entryway-tv-release-1.0.18-arm64-v8a.apk) |
-| Android TV（32 位） | **1.0.18** | 62 | Android 6.0+ · armeabi-v7a | [Entryway-tv-release-1.0.18-armeabi-v7a.apk](https://gitea.yamby.cn/yusheng/Entryway_Release/releases/download/android-tv-v1.0.18/Entryway-tv-release-1.0.18-armeabi-v7a.apk) | [下载](https://github.com/YuSheng-Jack/Entryway_Release/releases/download/android-tv-v1.0.18/Entryway-tv-release-1.0.18-armeabi-v7a.apk) |
+| Android 手机 | **1.0.20** | 80 | Android 8.1+ · arm64 | [entryway-release-1.0.20-arm64-v8a.apk](https://gitea.yamby.cn/yusheng/Entryway_Release/releases/download/android-phone-v1.0.20/entryway-release-1.0.20-arm64-v8a.apk) | [下载](https://github.com/YuSheng-Jack/Entryway_Release/releases/download/android-phone-v1.0.20/entryway-release-1.0.20-arm64-v8a.apk) |
+| Android TV（64 位） | **1.0.19** | 63 | Android 6.0+ · arm64 | [Entryway-tv-release-1.0.19-arm64-v8a.apk](https://gitea.yamby.cn/yusheng/Entryway_Release/releases/download/android-tv-v1.0.19/Entryway-tv-release-1.0.19-arm64-v8a.apk) | [下载](https://github.com/YuSheng-Jack/Entryway_Release/releases/download/android-tv-v1.0.19/Entryway-tv-release-1.0.19-arm64-v8a.apk) |
+| Android TV（32 位） | **1.0.19** | 63 | Android 6.0+ · armeabi-v7a | [Entryway-tv-release-1.0.19-armeabi-v7a.apk](https://gitea.yamby.cn/yusheng/Entryway_Release/releases/download/android-tv-v1.0.19/Entryway-tv-release-1.0.19-armeabi-v7a.apk) | [下载](https://github.com/YuSheng-Jack/Entryway_Release/releases/download/android-tv-v1.0.19/Entryway-tv-release-1.0.19-armeabi-v7a.apk) |
 | Windows x64 | 开发中 | — | Windows 10/11 | 独立版待发布 | — |
 
 | 安装包 | 大小 | SHA-256 |
 | --- | ---: | --- |
-| `entryway-release-1.0.19-arm64-v8a.apk` | 64,820,608 B | `a9d965ada29685d29c11005d961b710b7f3b202a6c40cbe4193891fc8179edc6` |
-| `Entryway-tv-release-1.0.18-arm64-v8a.apk` | 57,660,440 B | `1ea2e6d191183e812041a2d1e691bfcad5250010935bbd4bdb3db8a783d9f698` |
-| `Entryway-tv-release-1.0.18-armeabi-v7a.apk` | 51,210,560 B | `6020845816dcf29207ddc39b2979075670084c99425561d7fe7d64fc8c0bc898` |
+| `entryway-release-1.0.20-arm64-v8a.apk` | 65,604,541 B | `3a0c8e24208fee44248620f0ed4b3ced47ab5a76d3b8b5b02dd1b06a1a5f5987` |
+| `Entryway-tv-release-1.0.19-arm64-v8a.apk` | 57,906,403 B | `8f8bb6861a883b994bd7b23a568d66f1e514efcca7462de3c81893ed1e8566d7` |
+| `Entryway-tv-release-1.0.19-armeabi-v7a.apk` | 51,456,518 B | `54c33e4b13b20c7047e2ab8d0319edcd8a0e869a37e6d39de49295a1d5a4ddd1` |
 
 - 安装包均为 Release 构建，使用正式密钥签名（证书 SHA-256 `a027e7a59bb3931250385e1ba44bd049a9dca9a855101e3263d617b3919b7bcc`）。
 - **TV 该下哪个包**：大多数电视、投影仪、盒子用 64 位包；安装时提示「解析错误」「与设备不兼容」的老设备，改用 32 位包。应用内更新会按已装的包自动选择。
 - **从 1.0 之前的 Preview 版升级**：签名不同，不能直接覆盖。请先在「设置 › 备份与恢复」备份到本地文件或 WebDAV，卸载旧版、安装新版后再恢复。已装 1.0.1 及以后版本的，在应用内检查更新即可。
 - 每个版本的更新内容见对应 Release 说明：[Gitea Releases](https://gitea.yamby.cn/yusheng/Entryway_Release/releases) ｜ [GitHub Releases](https://github.com/YuSheng-Jack/Entryway_Release/releases)。`RELEASE_NOTES.md` 仅保留 v0.24.0 及更早的合并发布记录。
+
+手机版 1.0.20：全新分组卡片式设置页与播放状态 OSD / 完整媒体信息面板，新增 ExoPlayer 原盘直放、HDR Vivid（菁彩 HDR）、mpv 音频直通、Trakt 片单、自定义字幕字体及手机电视双向局域网同步；mpv 内嵌字幕改走内存缓存切换不卡顿，并修复继续观看、SDR 映射偏色、115 并发 403、线路遮挡与低帧率弹幕卡顿等反馈。完整内容见[手机更新说明](https://gitea.yamby.cn/yusheng/Entryway_Release/releases/tag/android-phone-v1.0.20)。
+
+TV 1.0.19：新增 ExoPlayer 原盘直放、HDR Vivid（菁彩 HDR）、mpv 音频直通、Trakt 片单、自定义字幕字体与双向局域网同步；重构点播聚合搜索为远端直查并新增近尾预缓存下一集；修复 mpv 内嵌字幕切换卡顿、内嵌 SubRip 不显示、立体声降混黑屏、缓冲菜单无法修改、海报白卡、演员关联作品错乱与开机联网延迟等反馈。完整内容见[TV 更新说明](https://gitea.yamby.cn/yusheng/Entryway_Release/releases/tag/android-tv-v1.0.19)。
 
 手机版 1.0.19：HDR 转杜比视界、SDR 转 HDR、杜比视界原生播放下的 ASS / PGS 字幕与零拷贝硬解修正；原盘可选标题、原地切换并复用会话；本机语音识别 AI 字幕、Gemini 实时翻译；Stremio 插件、组件管理、本地私有歌单、自定义下载目录与离线弹幕；修复继续观看丢记录、CMS 首字母搜索、IPTV 回放节目单、网盘直链过期等反馈。完整内容见[手机更新说明](https://gitea.yamby.cn/yusheng/Entryway_Release/releases/tag/android-phone-v1.0.19)。
 

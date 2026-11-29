@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "platform": "android-phone",
+  "release_tag": "android-phone-v1.0.20",
+  "app_version": "1.0.20",
+  "build_number": 80,
+  "channel": "release",
+  "abi": "arm64-v8a",
+  "source_commit": "572f723180fb3951a86d42afa2765628819f474b",
+  "source_repository": "YuSheng-Jack/Entryway",
+  "source_branch": "main"
+}

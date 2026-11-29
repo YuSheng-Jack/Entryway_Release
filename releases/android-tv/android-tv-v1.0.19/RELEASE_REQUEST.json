@@ -1,0 +1,15 @@
+{
+  "schema_version": 2,
+  "platform": "android-tv",
+  "release_tag": "android-tv-v1.0.19",
+  "app_version": "1.0.19",
+  "build_number": 63,
+  "channel": "release",
+  "abi": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ],
+  "source_commit": "572f723180fb3951a86d42afa2765628819f474b",
+  "source_repository": "YuSheng-Jack/Entryway",
+  "source_branch": "main"
+}
