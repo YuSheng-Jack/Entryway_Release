@@ -1,0 +1,20 @@
+{
+ "release_tag": "windows-v1.0.1",
+ "published_at": "2026-12-06T05:14:37Z",
+ "github": "https://github.com/YuSheng-Jack/Entryway_Release/releases/tag/windows-v1.0.1",
+ "gitea": "https://gitea.yamby.cn/yusheng/Entryway_Release/releases/tag/windows-v1.0.1",
+ "source_commit": "3dec0e98ddd2a73be278ea86e98777be7764441a",
+ "artifacts": [
+  {
+   "artifact": "Entryway-Setup-1.0.1-x64.exe",
+   "size": 146550612,
+   "sha256": "5a01ece93c8589236a16a41d36b97fcf4229aa001684f325973b6328135dc6b6"
+  }
+ ],
+ "download_service": {
+  "primary": "https://download.entryway.top/windows-v1.0.1/",
+  "backup": "https://download-sh.entryway.top/windows-v1.0.1/",
+  "manifest": "/updates/windows.json"
+ },
+ "verified": "Public downloads from download.entryway.top and download-sh.entryway.top (Zhangjiakou) fully re-hashed with 206 Range responses; Gitea and GitHub draft assets re-hashed and matched before anonymous public readback; both update manifests matched distribution/updates/windows.json on both clouds and Ed25519 signature verified against BUNDLED_MANIFEST_PUBLIC_KEY_PEM; website deployed by Deploy Entryway Website workflow (run 47611976417) and verified via HTTPS SHA-256 on www.entryway.top."
+}
