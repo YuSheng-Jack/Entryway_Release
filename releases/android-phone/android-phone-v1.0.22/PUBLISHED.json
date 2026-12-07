@@ -1,0 +1,20 @@
+{
+ "release_tag": "android-phone-v1.0.22",
+ "published_at": "2026-12-07T16:34:34Z",
+ "github": "https://github.com/YuSheng-Jack/Entryway_Release/releases/tag/android-phone-v1.0.22",
+ "gitea": "https://gitea.yamby.cn/yusheng/Entryway_Release/releases/tag/android-phone-v1.0.22",
+ "source_commit": "fab2865666f9ca8ea59c1083fb9a78852ce7d59e",
+ "artifacts": [
+  {
+   "artifact": "entryway-release-1.0.22-arm64-v8a.apk",
+   "size": 66037509,
+   "sha256": "f9897ab984ce038d06f98c86384932827d4739db72916224e71b706024c175fb"
+  }
+ ],
+ "download_service": {
+  "primary": "https://download.entryway.top/android-phone-v1.0.22/",
+  "backup": "https://download-sh.entryway.top/android-phone-v1.0.22/",
+  "manifest": "/updates/android-phone.json"
+ },
+ "verified": "Public downloads from download.entryway.top and download-sh.entryway.top (Zhangjiakou) fully re-hashed with 206 Range responses; Gitea and GitHub draft assets re-hashed and matched before anonymous public readback; both update manifests matched distribution/updates/android-phone.json on both clouds; website deployed by Deploy Entryway Website workflow (run 47867867920) and verified via HTTPS SHA-256 on www.entryway.top."
+}

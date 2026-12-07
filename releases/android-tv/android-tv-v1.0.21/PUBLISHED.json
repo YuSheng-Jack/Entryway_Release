@@ -1,0 +1,25 @@
+{
+ "release_tag": "android-tv-v1.0.21",
+ "published_at": "2026-12-07T16:34:34Z",
+ "github": "https://github.com/YuSheng-Jack/Entryway_Release/releases/tag/android-tv-v1.0.21",
+ "gitea": "https://gitea.yamby.cn/yusheng/Entryway_Release/releases/tag/android-tv-v1.0.21",
+ "source_commit": "fab2865666f9ca8ea59c1083fb9a78852ce7d59e",
+ "artifacts": [
+  {
+   "artifact": "Entryway-tv-release-1.0.21-arm64-v8a.apk",
+   "size": 58345600,
+   "sha256": "f1b503d5c6a8ce0b1bbe1fb05507d69c6722c45bdfdc4f47c876a388f86868b9"
+  },
+  {
+   "artifact": "Entryway-tv-release-1.0.21-armeabi-v7a.apk",
+   "size": 51879325,
+   "sha256": "8e41ac5213a14b512759d40c3fef40112fcc3100a531bf37f5f87d544b545946"
+  }
+ ],
+ "download_service": {
+  "primary": "https://download.entryway.top/android-tv-v1.0.21/",
+  "backup": "https://download-sh.entryway.top/android-tv-v1.0.21/",
+  "manifest": "/updates/android-tv.json"
+ },
+ "verified": "Public downloads from download.entryway.top and download-sh.entryway.top (Zhangjiakou) fully re-hashed with 206 Range responses for both arm64-v8a and armeabi-v7a APKs; Gitea and GitHub draft assets re-hashed and matched before anonymous public readback; both update manifests matched distribution/updates/android-tv.json on both clouds; website deployed by Deploy Entryway Website workflow (run 47867867920) and verified via HTTPS SHA-256 on www.entryway.top."
+}
