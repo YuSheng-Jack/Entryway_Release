@@ -1,0 +1,20 @@
+{
+ "release_tag": "windows-v1.0.6",
+ "published_at": "2026-12-21T16:48:33Z",
+ "github": "https://github.com/YuSheng-Jack/Entryway_Release/releases/tag/windows-v1.0.6",
+ "gitea": "https://gitea.yamby.cn/yusheng/Entryway_Release/releases/tag/windows-v1.0.6",
+ "source_commit": "b25e0aefaf1ce768a9eb7e3dfb38248d8063c82c",
+ "artifacts": [
+  {
+   "artifact": "Entryway-Setup-1.0.6-x64.exe",
+   "size": 147270485,
+   "sha256": "6c0b5280366c3e6c3d7afa3748d9e42820d8d4e4394bdd1ca50bf86123ab9970"
+  }
+ ],
+ "download_service": {
+  "primary": "https://download.entryway.top/windows-v1.0.6/",
+  "backup": "https://download-sh.entryway.top/windows-v1.0.6/",
+  "manifest": "/updates/windows.json"
+ },
+ "verified": "Stage C NAS handoff verified (READY, PE header valid, source_commit match, exact size and SHA-256); public downloads from download.entryway.top and download-sh.entryway.top (Zhangjiakou) fully re-hashed with 206 Range (MZ magic); signed /updates/windows.json verified via bundled Ed25519 public key and matched byte-for-byte on both clouds; Gitea (335) and GitHub (491498217) draft assets re-hashed and matched before anonymous public readback on GitHub, LAN Gitea, and gitea.yamby.cn; website deployed by Deploy Entryway Website workflow (run 50850035986) and verified via HTTPS SHA-256 on www.entryway.top."
+}
