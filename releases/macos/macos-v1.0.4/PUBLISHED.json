@@ -1,0 +1,20 @@
+{
+ "release_tag": "macos-v1.0.4",
+ "published_at": "2026-12-22T11:14:38Z",
+ "github": "https://github.com/YuSheng-Jack/Entryway_Release/releases/tag/macos-v1.0.4",
+ "gitea": "https://gitea.yamby.cn/yusheng/Entryway_Release/releases/tag/macos-v1.0.4",
+ "source_commit": "b3b789c6f785b79de2aaa1ca960deaa28ed55f19",
+ "artifacts": [
+  {
+   "artifact": "Entryway-1.0.4.dmg",
+   "size": 69904266,
+   "sha256": "02df227d758ffc2ac037cfb98cfacd445c3ad8d2ef120a6d5fb6dec87f67a614"
+  }
+ ],
+ "download_service": {
+  "primary": "https://download.entryway.top/macos-v1.0.4/",
+  "backup": "https://download-sh.entryway.top/macos-v1.0.4/",
+  "manifest": null
+ },
+ "verified": "Public downloads from download.entryway.top and download-sh.entryway.top (Zhangjiakou) fully re-hashed with 206 Range responses; Gitea (342) and GitHub (492645513) draft assets re-hashed and matched before anonymous public readback on GitHub, LAN Gitea, and gitea.yamby.cn; Universal DMG verified via hdiutil (VALID), lipo (x86_64 + arm64), ad-hoc codesign, Info.plist and DanmakuConfig.plist checks (Sparkle disabled), 0 plaintext secrets; website deployed by Deploy Entryway Website workflow (run 51043020332) and verified via HTTPS SHA-256 on www.entryway.top."
+}
