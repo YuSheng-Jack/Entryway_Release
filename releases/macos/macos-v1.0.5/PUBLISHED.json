@@ -1,0 +1,20 @@
+{
+ "release_tag": "macos-v1.0.5",
+ "published_at": "2026-12-29T17:05:12Z",
+ "github": "https://github.com/YuSheng-Jack/Entryway_Release/releases/tag/macos-v1.0.5",
+ "gitea": "https://gitea.yamby.cn/yusheng/Entryway_Release/releases/tag/macos-v1.0.5",
+ "source_commit": "167e6856ba3cdf6b4a4e1d7ffbbe3b3d7c5820d3",
+ "artifacts": [
+  {
+   "artifact": "Entryway-1.0.5.dmg",
+   "size": 74553521,
+   "sha256": "b818ca4eb5948c5e0a31ebe8fa8558ff70ceedca15790216f5c377e6a72458fe"
+  }
+ ],
+ "download_service": {
+  "primary": "https://download.entryway.top/macos-v1.0.5/",
+  "backup": "https://download-sh.entryway.top/macos-v1.0.5/",
+  "manifest": null
+ },
+ "verified": "Public downloads from download.entryway.top and download-sh.entryway.top (Zhangjiakou) fully re-hashed with 206 Range responses; Gitea (350) and GitHub (502663261) draft assets re-hashed and matched before anonymous public readback on GitHub, LAN Gitea, and gitea.yamby.cn; Universal DMG verified via hdiutil (VALID), lipo (x86_64 + arm64), ad-hoc codesign, Info.plist and DanmakuConfig.plist checks (Sparkle disabled), 0 plaintext secrets; website 8dc2d8556fd098925d06b4b837416d3c7bccf467 deployed via sanctioned local restricted receiver (run_id 52569750576, run_number 48, backup 20261229T170445Z-8dc2d8556fd0-52569750576-1, after GitHub Actions billing limit) and verified via HTTPS SHA-256 on www.entryway.top."
+}

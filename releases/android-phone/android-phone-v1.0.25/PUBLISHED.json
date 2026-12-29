@@ -1,0 +1,20 @@
+{
+ "release_tag": "android-phone-v1.0.25",
+ "published_at": "2026-12-29T17:05:12Z",
+ "github": "https://github.com/YuSheng-Jack/Entryway_Release/releases/tag/android-phone-v1.0.25",
+ "gitea": "https://gitea.yamby.cn/yusheng/Entryway_Release/releases/tag/android-phone-v1.0.25",
+ "source_commit": "167e6856ba3cdf6b4a4e1d7ffbbe3b3d7c5820d3",
+ "artifacts": [
+  {
+   "artifact": "entryway-release-1.0.25-arm64-v8a.apk",
+   "size": 78716899,
+   "sha256": "69950546146d57c43135962db75ae50176433935c0ea574f1ae89fbd3115367d"
+  }
+ ],
+ "download_service": {
+  "primary": "https://download.entryway.top/android-phone-v1.0.25/",
+  "backup": "https://download-sh.entryway.top/android-phone-v1.0.25/",
+  "manifest": "/updates/android-phone.json"
+ },
+ "verified": "Public downloads from download.entryway.top and download-sh.entryway.top (Zhangjiakou) fully re-hashed with 206 Range (PK magic); official apksigner certificate and libdandansign.so verified with 0 plaintext secrets; Gitea (348) and GitHub (502661317) draft assets re-hashed and matched before anonymous public readback on GitHub, LAN Gitea, and gitea.yamby.cn; /updates/android-phone.json matched distribution/updates/android-phone.json byte-for-byte on both clouds; website 8dc2d8556fd098925d06b4b837416d3c7bccf467 deployed via sanctioned local restricted receiver (run_id 52569750576, run_number 48, backup 20261229T170445Z-8dc2d8556fd0-52569750576-1, after GitHub Actions billing limit) and verified via HTTPS SHA-256 on www.entryway.top."
+}

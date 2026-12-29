@@ -1,0 +1,20 @@
+{
+ "release_tag": "windows-v1.0.8",
+ "published_at": "2026-12-29T17:05:12Z",
+ "github": "https://github.com/YuSheng-Jack/Entryway_Release/releases/tag/windows-v1.0.8",
+ "gitea": "https://gitea.yamby.cn/yusheng/Entryway_Release/releases/tag/windows-v1.0.8",
+ "source_commit": "167e6856ba3cdf6b4a4e1d7ffbbe3b3d7c5820d3",
+ "artifacts": [
+  {
+   "artifact": "Entryway-Setup-1.0.8-x64.exe",
+   "size": 153464195,
+   "sha256": "3f3ad8d470890ecd04f4f5ecf95d866c6a66acc36a838de00beae69a85a06e44"
+  }
+ ],
+ "download_service": {
+  "primary": "https://download.entryway.top/windows-v1.0.8/",
+  "backup": "https://download-sh.entryway.top/windows-v1.0.8/",
+  "manifest": "/updates/windows.json"
+ },
+ "verified": "Stage C NAS handoff verified (READY, PE header valid, source_commit match, default stock-20261204-unpatched kernel, exact size and SHA-256); public downloads from download.entryway.top and download-sh.entryway.top (Zhangjiakou) fully re-hashed with 206 Range (MZ magic); signed /updates/windows.json verified via bundled Ed25519 public key ({\"verified\":true,\"skipped\":false}) and matched byte-for-byte on both clouds; Gitea (351) and GitHub (502664021) draft assets re-hashed and matched before anonymous public readback on GitHub, LAN Gitea, and gitea.yamby.cn; website 8dc2d8556fd098925d06b4b837416d3c7bccf467 deployed via sanctioned local restricted receiver (run_id 52569750576, run_number 48, backup 20261229T170445Z-8dc2d8556fd0-52569750576-1, after GitHub Actions billing limit) and verified via HTTPS SHA-256 on www.entryway.top."
+}

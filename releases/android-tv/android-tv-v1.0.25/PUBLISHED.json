@@ -1,0 +1,25 @@
+{
+ "release_tag": "android-tv-v1.0.25",
+ "published_at": "2026-12-29T17:05:12Z",
+ "github": "https://github.com/YuSheng-Jack/Entryway_Release/releases/tag/android-tv-v1.0.25",
+ "gitea": "https://gitea.yamby.cn/yusheng/Entryway_Release/releases/tag/android-tv-v1.0.25",
+ "source_commit": "167e6856ba3cdf6b4a4e1d7ffbbe3b3d7c5820d3",
+ "artifacts": [
+  {
+   "artifact": "Entryway-tv-release-1.0.25-arm64-v8a.apk",
+   "size": 62401099,
+   "sha256": "7de972b10eba82863cd2e1e70af19daf9af86d60b0d4e5225a136ba98507ef63"
+  },
+  {
+   "artifact": "Entryway-tv-release-1.0.25-armeabi-v7a.apk",
+   "size": 55934810,
+   "sha256": "b79d44496efec46de03fa28bf8165b0750d469cc956f2eaf0aa72d285840ced8"
+  }
+ ],
+ "download_service": {
+  "primary": "https://download.entryway.top/android-tv-v1.0.25/",
+  "backup": "https://download-sh.entryway.top/android-tv-v1.0.25/",
+  "manifest": "/updates/android-tv.json"
+ },
+ "verified": "Public downloads from download.entryway.top and download-sh.entryway.top (Zhangjiakou) fully re-hashed with 206 Range (PK magic) for both arm64-v8a and armeabi-v7a APKs; scripts/verify-r8-tv.sh passed on both APKs; Gitea (349) and GitHub (502662039) draft assets re-hashed and matched before anonymous public readback on GitHub, LAN Gitea, and gitea.yamby.cn; /updates/android-tv.json matched distribution/updates/android-tv.json byte-for-byte on both clouds; website 8dc2d8556fd098925d06b4b837416d3c7bccf467 deployed via sanctioned local restricted receiver (run_id 52569750576, run_number 48, backup 20261229T170445Z-8dc2d8556fd0-52569750576-1, after GitHub Actions billing limit) and verified via HTTPS SHA-256 on www.entryway.top."
+}
